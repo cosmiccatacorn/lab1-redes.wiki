@@ -12,7 +12,9 @@ Capa DLL y Network en el contexto
 Finalmente, es importante mencionar brevemente la capa de aplicación, donde Juanita debe autenticarse para poder acceder a los contenidos disponibles para su suscripción.
 ## Topología de Red
 
-La topología de red propuesta corresponde a una red SOHO 
+La topología de red propuesta corresponde a una red SOHO, de tipo estrella, donde se emplea un Home Router. Este tiene un alcance de x m2,cuenta con una velocidad de subida de x Mbps y de descarga de y Mbps. Cuenta con x puertos para conexiones físicas vía Etheret, y tiene n puertos de WiFi disponibles. El ancho de banda es de k, para favorecer el acceso a plataformas de streaming. Sin embargo, dado que el modem usa fibra óptica y el acceso a internet es coaxial, fue necesario emplear un modem que tradujera las señales análogas a digitales. NAT & DNS
+
+Para simular el internet, se utilizó CloudPT, que se encarga del direccionamiento. Server usa DHCP y HTTPS. El server está conectado a un Router 2911, frecuentemente empleado en contextos de alto tráfico, lo cual es ideal para simular la plataforma.
 
 ## Implementación en CPT
 Implementación lógica de la red en CPT
