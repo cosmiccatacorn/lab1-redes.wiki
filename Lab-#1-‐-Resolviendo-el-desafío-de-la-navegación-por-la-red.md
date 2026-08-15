@@ -18,15 +18,13 @@ Por su parte, los medios no guiados se comunican usando ondas electromagnéticas
 
 ### Capa de enlace de datos y capa de red en el contexto
 
-En la capa de enlace de datos se realiza la comunicación dentro de cada segmento de red mediante tecnologías como Ethernet o Wi-Fi, además del direccionamiento físico mediante direcciones MAC. En la capa de red se utiliza el protocolo IP para identificar los dispositivos y permitir el encaminamiento de los paquetes entre diferentes redes.
+En la capa de enlace de datos se realiza la comunicación dentro de cada segmento de red mediante tecnologías como Ethernet o Wi-Fi, además del direccionamiento físico mediante direcciones MAC. En la capa de red se utiliza el protocolo IP para identificar los dispositivos y permitir el encaminamiento de los paquetes entre diferentes redes. [5]
 
 Para que los dispositivos de Juanita puedan comunicarse con el servidor remoto, el Home Router funciona como dispositivo de interconexión entre la red doméstica y la red externa. Además, puede realizar NAT para permitir la comunicación entre los dispositivos de la red local y la red externa.
 
-También se utiliza DHCP para facilitar la configuración automática de los parámetros de red de los dispositivos, como la dirección IP, la máscara de subred, la puerta de enlace predeterminada y, según la configuración, el servidor DNS.
+También se utiliza DHCP para facilitar la configuración automática de los parámetros de red de los dispositivos, como la dirección IP, la máscara de subred, la puerta de enlace predeterminada y, según la configuración, el servidor DNS. El servicio DNS permite resolver el nombre de dominio netflix.com hacia la dirección IP del servidor web utilizado en la simulación. De esta forma, el dispositivo de Juanita puede utilizar el nombre de dominio para acceder al servidor remoto sin necesidad de conocer directamente su dirección IP.
 
-El servicio DNS permite resolver el nombre de dominio netflix.com hacia la dirección IP del servidor web utilizado en la simulación. De esta forma, el dispositivo de Juanita puede utilizar el nombre de dominio para acceder al servidor remoto sin necesidad de conocer directamente su dirección IP.
-
-Finalmente, es importante mencionar brevemente la capa de aplicación, donde Juanita debe autenticarse para poder acceder a los contenidos disponibles para su suscripción. En Cisco Packet Tracer, este comportamiento se representa mediante el acceso al servidor web configurado para simular el servicio de Netflix.
+Finalmente, es importante mencionar brevemente la capa de aplicación, donde Juanita debe autenticarse para poder acceder a los contenidos disponibles para su suscripción. En Cisco Packet Tracer, este comportamiento se representa mediante el acceso al servidor web configurado para simular el servicio de Netflix. [5]
 
 ## Topología de Red
 
@@ -87,14 +85,26 @@ Finalmente, se utilizó el modo Simulation de Cisco Packet Tracer para observar 
 
 [4] Cisco, “Cisco 2900 Series Integrated Services Routers Data Sheet,” Cisco Systems.
 
+[5] Tanenbaum A., "Computer Networts," Fifth Ed, Pearson.
+
 # Declaración de Uso de Inteligencia Artificial
 
-Durante el desarrollo del reto se utilizó Inteligencia Artificial como herramienta de apoyo para la revisión de conceptos relacionados con redes y comunicación de datos, direccionamiento IP, ampliar el marco teórico sobre capas superiores de los modelos OSI y TCP-IP, así como corregir de la documentación.
+Durante el desarrollo del reto se utilizó Inteligencia Artificial como herramienta de apoyo para la revisión de conceptos relacionados con redes y comunicación de datos, direccionamiento IP, ampliar el marco teórico sobre capas superiores de los modelos OSI y TCP-IP..
 
 Las respuestas obtenidas mediante Inteligencia Artificial fueron utilizadas como apoyo y no como sustituto del análisis realizado por el equipo. La información técnica fue contrastada con documentación de fabricantes, estándares y fuentes oficiales, y posteriormente se verificó su aplicación dentro de la topología implementada en Cisco Packet Tracer.
 
 Las preguntas realizadas a la herramienta de Inteligencia Artificial y los enlaces o transcripciones correspondientes se incluirán en esta sección de acuerdo con los requisitos establecidos para el laboratorio.
 
 https://share.gemini.google/YrZl03e0BK6d - Configuración de direcciones IP
-poner link- Ampliar marco teórico de capas superiores del modelo OSI y TCP-IP
+Prompt enviado:
+¿Cómo lo validamos?
+Se validó en Cisco Packet Tracer al configurar las IPs
+---
+poner link :p - Ampliar marco teórico de capas 2 y 3 del modelo OSI y TCP-IP
 
+Prompt enviado: 
+
+"Eres un ingeniero de redes de datos. Aborda en este caso de estudio en dos o tres párrafos la capa DLL y la capa de Red según el modelo OSI/ TCP-IP: Juanita Smith y sus familiares quieren navegar por el sitio web de netflix.com desde su casa, utilizando sus dispositivos, tales como computadoras personales y teléfonos celulares, a través de una red y comunicación de datos."
+
+¿Cómo lo validamos?
+Contrastamos la información suministrada con el libro de Tanenbaum, quien explica detalladamente el marco conceptual y teórico utilizado en este caso.
