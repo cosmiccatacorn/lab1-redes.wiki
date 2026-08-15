@@ -30,17 +30,17 @@ Finalmente, es importante mencionar brevemente la capa de aplicación, donde Jua
 
 ## Topología de Red
 
-La topología de red propuesta corresponde a una red SOHO, de tipo estrella, donde se emplea un Home Router como dispositivo central de la red doméstica. Los dispositivos finales se conectan al Home Router mediante conexiones cableadas o inalámbricas, dependiendo de las capacidades de cada dispositivo.
+<img width="630" height="523" alt="image" src="https://github.com/user-attachments/assets/116917d7-ced0-49c2-bf8d-beb53be3ee98" />
 
-La red doméstica corresponde a una LAN, mientras que el segmento inalámbrico corresponde a una WLAN. La comunicación entre la red doméstica y el servidor remoto representa una conexión WAN dentro de la simulación.
 
-El Home Router permite la conexión de los dispositivos de la familia mediante Wi-Fi y mediante conexiones Ethernet. Sus características de velocidad, número de puertos y cobertura deben especificarse de acuerdo con el dispositivo utilizado en Cisco Packet Tracer.
+La topología de red propuesta corresponde a una red SOHO, de tipo árbol, con una red LAN/WLAN estrella donde se emplea un Home Router como dispositivo central. Los dispositivos finales se conectan al Home Router mediante conexiones cableadas o inalámbricas, dependiendo de las capacidades de cada dispositivo.
+La comunicación entre la red doméstica y el servidor remoto representa una conexión WAN dentro de la simulación.
 
-Para representar la conexión entre la red doméstica y la infraestructura externa, se emplea un modem y el objeto Cloud-PT. En esta simulación, Cloud-PT representa de manera simplificada la infraestructura de red externa o del proveedor de servicios de Internet.
+El Home Router permite la conexión de los dispositivos de la familia mediante Wi-Fi y mediante conexiones Ethernet.
 
-Para simular el Internet, se utilizó Cloud-PT como elemento de interconexión entre la red doméstica y la red remota. En el extremo remoto se utiliza un Router 2911 para representar la infraestructura de encaminamiento, conectado al servidor que representa el centro de datos de Netflix.
+Para representar la conexión entre la red de Juanita y la infraestructura externa, se emplea un modem y el objeto Cloud-PT. En esta simulación, Cloud-PT representa de manera simplificada la infraestructura de red externa, y modem la del proveedor de servicios de Internet.
 
-El servidor se configura para proporcionar los servicios necesarios para la simulación, incluyendo DNS y el servicio web utilizado para demostrar la navegación mediante Web Browser.
+En el nodo final, se utiliza un Router 2911 para representar la infraestructura de encaminamiento, conectado al servidor que representa el centro de datos de Netflix. El servidor se configuró para brindar los servicios como DNS y el servicio web utilizado para demostrar la navegación mediante Web Browser.
 
 ## Implementación en CPT
 
@@ -68,11 +68,14 @@ En CPT, al acceder al Desktop de los dispositivos, se accedió al Web Browser y 
 ### Ping
 
 Se utilizó el comando ping para comprobar la conectividad entre los dispositivos de la red con netflix.com
-(imagen)
+<img width="685" height="568" alt="image" src="https://github.com/user-attachments/assets/1f672eac-be2e-4fe6-abdf-f7398fcdaf5d" />
+
 
 ### Modo Simulation
 
-Finalmente, se utilizó el modo Simulation de Cisco Packet Tracer para observar el flujo de los paquetes durante la comunicación. Esta herramienta permitió relacionar el funcionamiento de los protocolos utilizados con las diferentes capas del modelo OSI y TCP/IP.
+Finalmente, se utilizó el modo Simulation de Cisco Packet Tracer para observar el flujo de los paquetes durante la comunicación. 
+<img width="1222" height="509" alt="image" src="https://github.com/user-attachments/assets/b84a1ee2-6c10-48a6-b4d0-1ae866ef251f" />
+
 
 # Referencias
 
