@@ -94,13 +94,16 @@ Durante el desarrollo del reto se utilizó Inteligencia Artificial como herramie
 Las respuestas obtenidas mediante Inteligencia Artificial fueron utilizadas como apoyo y no como sustituto del análisis realizado por el equipo. La información técnica fue contrastada con documentación de fabricantes, estándares y fuentes oficiales, y posteriormente se verificó su aplicación dentro de la topología implementada en Cisco Packet Tracer.
 
 Las preguntas realizadas a la herramienta de Inteligencia Artificial y los enlaces o transcripciones correspondientes se incluirán en esta sección de acuerdo con los requisitos establecidos para el laboratorio.
-
+---
 https://share.gemini.google/YrZl03e0BK6d - Configuración de direcciones IP
+
+
 Prompt enviado:
 ¿Cómo lo validamos?
 Se validó en Cisco Packet Tracer al configurar las IPs
 ---
 poner link :p - Ampliar marco teórico de capas 2 y 3 del modelo OSI y TCP-IP
+
 
 Prompt enviado: 
 
