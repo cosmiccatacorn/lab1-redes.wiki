@@ -89,20 +89,24 @@ Finalmente, se utilizó el modo Simulation de Cisco Packet Tracer para observar 
 
 # Declaración de Uso de Inteligencia Artificial
 
-Durante el desarrollo del reto se utilizó Inteligencia Artificial como herramienta de apoyo para la revisión de conceptos relacionados con redes y comunicación de datos, direccionamiento IP, ampliar el marco teórico sobre capas superiores de los modelos OSI y TCP-IP..
+Durante el desarrollo del reto se utilizó Inteligencia Artificial como herramienta de apoyo para la revisión de conceptos relacionados con redes y comunicación de datos, direccionamiento IP, y ampliar el marco teórico sobre capas superiores de los modelos OSI y TCP-IP.
 
-Las respuestas obtenidas mediante Inteligencia Artificial fueron utilizadas como apoyo y no como sustituto del análisis realizado por el equipo. La información técnica fue contrastada con documentación de fabricantes, estándares y fuentes oficiales, y posteriormente se verificó su aplicación dentro de la topología implementada en Cisco Packet Tracer.
 
-Las preguntas realizadas a la herramienta de Inteligencia Artificial y los enlaces o transcripciones correspondientes se incluirán en esta sección de acuerdo con los requisitos establecidos para el laboratorio.
 ---
-https://share.gemini.google/YrZl03e0BK6d - Configuración de direcciones IP
+https://share.gemini.google/YrZl03e0BK6d - Configuración de direcciones IP con Gemini
 
 
-Prompt enviado:
+Prompt enviado: 
+"Tengo la siguiente topologia de red, ayudame a configurar con ip genericas 
+ya tengo en el router 192.168.1.1 " 
+<img width="645" height="392" alt="image" src="https://github.com/user-attachments/assets/59dfa42d-9df9-4e71-9f77-a1d81d7871c4" />
+
 ¿Cómo lo validamos?
 Se validó en Cisco Packet Tracer al configurar las IPs
+
+
 ---
-poner link :p - Ampliar marco teórico de capas 2 y 3 del modelo OSI y TCP-IP
+poner link :p - Ampliar marco teórico de capas 2 y 3 del modelo OSI y TCP-IP con ChatGPT
 
 
 Prompt enviado: 
